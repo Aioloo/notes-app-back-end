@@ -1,6 +1,6 @@
 import { Router } from 'express';
-import { login, refreshToken, logout } from '../controllers/authentication-controller.js';
-import validate from '../../../middlewares/validate.js';
+import { login, refreshToken, logout } from '../controller/authentication-controller.js';
+import { validate } from '../../../middleware/validate.js';
 import {
  postAuthenticationPayloadSchema,
  putAuthenticationPayloadSchema,
